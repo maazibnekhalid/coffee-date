@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@import "react-day-picker/style.css";
+
+:root {
+  --background: #fff6f4;
+  --foreground: #4d2632;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #ff9ec7;
+  color: #5c2337;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.coffee-calendar {
+  --rdp-accent-color: #ff4f93;
+  --rdp-accent-background-color: #ffe1ed;
+  --rdp-day_button-border-radius: 999px;
+  --rdp-selected-border: 2px solid #ff4f93;
+  width: 100%;
+  max-width: none;
+  color: #5c2337;
+}
+
+.coffee-calendar .rdp-months {
+  justify-content: center;
+}
+
+.coffee-calendar .rdp-month {
+  width: 100%;
+  max-width: 28rem;
+}
+
+.coffee-calendar .rdp-month_caption {
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #5c2337;
+}
+
+.coffee-calendar .rdp-chevron {
+  fill: #d73575;
+}
+
+.coffee-calendar .rdp-weekday {
+  color: #a64a64;
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.coffee-calendar .rdp-day {
+  padding: 0.18rem;
+}
+
+.coffee-calendar .rdp-day_button {
+  height: clamp(2.35rem, 9vw, 3.2rem);
+  width: clamp(2.35rem, 9vw, 3.2rem);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.5);
+  font-weight: 800;
+  transition:
+    transform 180ms ease,
+    background 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.coffee-calendar .rdp-day_button:hover {
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 12px 30px rgba(255, 79, 147, 0.18);
+  transform: translateY(-2px);
+}
+
+.coffee-calendar .rdp-selected .rdp-day_button {
+  background: #ff4f93;
+  color: #ffffff;
+  box-shadow: 0 16px 35px rgba(255, 79, 147, 0.35);
+}
+
+.coffee-calendar .rdp-disabled {
+  opacity: 0.28;
+}
+
+@media (max-width: 420px) {
+  .coffee-calendar .rdp-day {
+    padding: 0.05rem;
+  }
+}
